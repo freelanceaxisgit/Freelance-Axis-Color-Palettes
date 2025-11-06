@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelance Axis | 1,671+ Premium Color Palettes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;700&family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&family=Source+Sans+Pro:wght@400;700&family=Raleway:wght@400;700&family=Lora:wght@400;700&family=Playfair+Display:wght@400;700&family=Merriweather:wght@400;700&family=Georgia:wght@400;700&family=Crimson+Text:wght@400;700&family=Bebas+Neue&family=Oswald:wght@400;700&family=Lobster&family=Abril+Fatface&family=Dancing+Script:wght@400;700&family=Pacifico&family=Caveat:wght@400;700&family=Source+Code+Pro:wght@400;700&family=Fira+Mono:wght@400;700&family=Inconsolata:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 40px;
+            background: linear-gradient(135deg, #f0f2f5 0%, #e0e7ff 100%);
+            color: #2d2d2d;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        h1 {
+            color: #1a1a1a;
+            font-size: 2.8em;
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .subtitle {
+            color: #4a4a4a;
+            font-size: 1.3em;
+            font-weight: 400;
+        }
+        .website-types {
+            max-width: 1400px;
+            margin: 0 auto 40px;
+            text-align: center;
+        }
+        .website-types h2 {
+            font-size: 2em;
+            color: #1a1a1a;
+            margin-bottom: 20px;
+        }
+        .website-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 25px;
+        }
+        .website-card {
+            background: #fff;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .website-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+        .website-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            cursor: pointer;
+        }
+        .website-card h3 {
+            font-size: 1.2em;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+        }
+        .website-card p {
+            font-size: 0.9em;
+            color: #555;
+            margin-bottom: 10px;
+        }
+        .website-card .palette-note {
+            font-size: 0.8em;
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+        .website-card .view-btn {
+            display: inline-block;
+            padding: 8px 15px;
+            background: linear-gradient(135deg, #007bff, #0056b3);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 0.9em;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .website-card .view-btn:hover {
+            background: linear-gradient(135deg, #0056b3, #003d82);
+            transform: translateY(-2px);
+        }
+        .category-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        .category-btn {
+            padding: 12px 20px;
+            background: #ffffff;
+            color: #2d2d2d;
+            border: 1px solid #ddd;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .category-btn:hover, .category-btn.active {
+            background: linear-gradient(135deg, #ffd700, #ffaa00);
+            color: #fff;
+            border-color: transparent;
+        }
+        .family-filters {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        .family-btn {
+            padding: 8px 15px;
+            background: #6c757d;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.9em;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .family-btn:hover, .family-btn.active {
+            background: #5a6268;
+            transform: translateY(-2px);
+        }
+        .filters {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            padding: 10px 15px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .filter-btn:hover, .filter-btn.active {
+            background: #0056b3;
+            transform: translateY(-2px);
+        }
+        .palettes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 25px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .palette {
+            background: #fff;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .palette:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+        .colors-preview {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 15px;
+            justify-content: center;
+        }
+        .color-swatch {
+            flex: 1;
+            height: 50px;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+        .color-swatch:hover {
+            transform: scale(1.05);
+        }
+        .hex-codes {
+            font-size: 13px;
+            margin-bottom: 15px;
+            color: #555;
+            word-break: break-all;
+        }
+        .copy-btn {
+            width: 100%;
+            padding: 10px;
+            background: linear-gradient(135deg, #28a745, #1e7e34);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .copy-btn:hover {
+            background: linear-gradient(135deg, #218838, #1a6b2d);
+            transform: translateY(-2px);
+        }
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 30px;
+            color: #4a4a4a;
+            font-size: 0.9em;
+        }
+        footer a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        footer a:hover {
+            color: #ffaa00;
+            text-decoration: underline;
+        }
+        @media (max-width: 600px) {
+            .palettes-grid, .website-grid {
+                grid-template-columns: 1fr;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            .subtitle, .website-types h2 {
+                font-size: 1.1em;
+            }
+            .category-btn, .family-btn, .filter-btn, .website-card .view-btn {
+                padding: 8px 12px;
+                font-size: 0.9em;
+            }
+            .website-card img {
+                height: 120px;
+            }
+        }
+
+.font-styles {
+    max-width: 1400px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+.font-styles h2 {
+    font-size: 2em;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+.font-styles .subtitle {
+    color: #4a4a4a;
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+.font-category-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+.font-category-btn {
+    padding: 12px 20px;
+    background: #ffffff;
+    color: #2d2d2d;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.font-category-btn:hover, .font-category-btn.active {
+    background: linear-gradient(135deg, #ff6b6b, #d94545);
+    color: #fff;
+    border-color: transparent;
+}
+.font-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 25px;
+}
+.font-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.font-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+.font-card .font-preview {
+    font-size: 1.5em;
+    font-weight: 600;
+    color: #2d2d2d;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+}
+.font-card h3 {
+    font-size: 1.2em;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+.font-card p {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 15px;
+}
+.font-card .try-btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background: linear-gradient(135deg, #ff6b6b, #d94545);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.9em;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.font-card .try-btn:hover {
+    background: linear-gradient(135deg, #d94545, #b32d2d);
+    transform: translateY(-2px);
+}
+@media (max-width: 600px) {
+    .font-grid {
+        grid-template-columns: 1fr;
+    }
+    .font-card .font-preview {
+        font-size: 1.2em;
+    }
+    .font-category-btn {
+        padding: 8px 12px;
+        font-size: 0.9em;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎨 Freelance Axis Color Palettes</h1>
+        <p class="subtitle">Discover 1,671+ premium, classical, and light palettes for your design projects</p>
+    </header>
+
+    <section class="website-types">
+        <h2>Website Types We Design</h2>
+        <div class="website-grid">
+            <div class="website-card">
+                <a href="https://preview.colorlib.com/theme/personal/" target="_blank">
+                    
+                </a>
+                <h3>Portfolio</h3>
+                <p>Showcase your work with a sleek, professional portfolio site tailored to your personal or creative brand.</p>
+                <p class="palette-note">Use Premium palettes for bold, vibrant designs.</p>
+                <a href="https://preview.colorlib.com/theme/personal/" target="_blank" class="view-btn">View Stunning Example</a>
+            </div>
+            <div class="website-card">
+                <a href="https://preview.colorlib.com/theme/shoppers/" target="_blank">
+                                   </a>
+                <h3>E-commerce</h3>
+                <p>Build engaging online stores with seamless shopping experiences to boost your sales.</p>
+                <p class="palette-note">Light palettes for clean, user-friendly interfaces.</p>
+                <a href="https://preview.colorlib.com/theme/shoppers/" target="_blank" class="view-btn">View Stunning Example</a>
+            </div>
+            <div class="website-card">
+                <a href="https://preview.colorlib.com/theme/magdesign/" target="_blank">
+                   
+                </a>
+                <h3>Blog</h3>
+                <p>Create content-driven blogs for writers, influencers, or hobbyists with modern layouts.</p>
+                <p class="palette-note">Classical palettes for timeless, readable designs.</p>
+                <a href="https://preview.colorlib.com/theme/magdesign/" target="_blank" class="view-btn">View Stunning Example</a>
+            </div>
+            <div class="website-card">
+                <a href="https://preview.colorlib.com/theme/corporate/" target="_blank">
+                                   </a>
+                <h3>Business</h3>
+                <p>Professional websites for small businesses or corporations to establish a strong online presence.</p>
+                <p class="palette-note">Premium or Classical for professional aesthetics.</p>
+                <a href="https://preview.colorlib.com/theme/corporate/" target="_blank" class="view-btn">View Stunning Example</a>
+            </div>
+            <div class="website-card">
+                <a href="https://preview.colorlib.com/theme/charity/" target="_blank">
+                                    </a>
+                <h3>Non-Profit</h3>
+                <p>Engaging sites for charities and organizations to share your mission and attract support.</p>
+                <p class="palette-note">Light palettes for approachable, trustworthy vibes.</p>
+                <a href="https://preview.colorlib.com/theme/charity/" target="_blank" class="view-btn">View Stunning Example</a>
+            </div>
+            <div class="website-card">
+                <a href="https://preview.colorlib.com/theme/education/" target="_blank">
+                                    </a>
+                <h3>Educational</h3>
+                <p>Interactive platforms for courses, schools, or e-learning with intuitive designs.</p>
+                <p class="palette-note">Light or Classical for clear, focused layouts.</p>
+                <a href="https://preview.colorlib.com/theme/education/" target="_blank" class="view-btn">View Stunning Example</a>
+            </div>
+            <div class="website-card">
+                <a href="https://preview.colorlib.com/theme/agency/" target="_blank">
+                   
+                </a>
+                <h3>Creative/Agency</h3>
+                <p>Bold, artistic sites for designers, agencies, or creatives to stand out.</p>
+                <p class="palette-note">Premium palettes for vibrant, unique designs.</p>
+                <a href="https://html5up.net/spectral" target="_blank" class="view-btn">View Stunning Example</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="category-tabs">
+        <button class="category-btn active" data-category="premium">Premium</button>
+        <button class="category-btn" data-category="classical">Classical</button>
+        <button class="category-btn" data-category="light">Light</button>
+    </div>
+
+    <div class="family-filters">
+        <button class="family-btn active" data-family="all">All Colors</button>
+        <button class="family-btn" data-family="blue">Blue Family</button>
+        <button class="family-btn" data-family="red">Red Family</button>
+        <button class="family-btn" data-family="green">Green Family</button>
+        <button class="family-btn" data-family="yellow">Yellow Family</button>
+        <button class="family-btn" data-family="purple">Purple Family</button>
+        <button class="family-btn" data-family="orange">Orange Family</button>
+        <button class="family-btn" data-family="neutral">Neutral Family</button>
+    </div>
+
+    <div class="filters" id="filters">
+        <button class="filter-btn active" data-colors="2">2 Colors</button>
+        <button class="filter-btn" data-colors="3">3 Colors</button>
+        <button class="filter-btn" data-colors="4">4 Colors</button>
+        <button class="filter-btn" data-colors="5">5 Colors</button>
+        <button class="filter-btn" data-colors="6">6 Colors</button>
+        <button class="filter-btn" data-colors="7">7 Colors</button>
+    </div>
+
+	
+
+
+    <div class="palettes-grid" id="palettes-grid">
+        <!-- Palettes will be generated here -->
+    </div>
+
+
+<section class="font-styles">
+    <h2>Font Styles for Your Projects</h2>
+    <p class="subtitle">Explore our curated selection of fonts to enhance your website’s typography</p>
+    <div class="font-category-tabs">
+        <button class="font-category-btn active" data-font-category="all">All Fonts</button>
+        <button class="font-category-btn" data-font-category="sans-serif">Sans-serif</button>
+        <button class="font-category-btn" data-font-category="serif">Serif</button>
+        <button class="font-category-btn" data-font-category="display">Display</button>
+        <button class="font-category-btn" data-font-category="handwriting">Handwriting</button>
+        <button class="font-category-btn" data-font-category="monospace">Monospace</button>
+    </div>
+    <div class="font-grid" id="font-grid">
+        <div class="font-card" data-font-category="sans-serif">
+            <div class="font-preview" style="font-family: 'Roboto', sans-serif;">Roboto Preview</div>
+            <h3>Roboto</h3>
+            <p>Sans-serif, Modern: Versatile and professional, ideal for corporate and e-commerce sites.</p>
+            <a href="https://fonts.google.com/specimen/Roboto" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="sans-serif">
+            <div class="font-preview" style="font-family: 'Montserrat', sans-serif;">Montserrat Preview</div>
+            <h3>Montserrat</h3>
+            <p>Sans-serif, Geometric: Stylish and modern, perfect for creative portfolios and agencies.</p>
+            <a href="https://fonts.google.com/specimen/Montserrat" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="sans-serif">
+            <div class="font-preview" style="font-family: 'Open Sans', sans-serif;">Open Sans Preview</div>
+            <h3>Open Sans</h3>
+            <p>Sans-serif, Neutral: Simple and readable, great for e-commerce and non-profits.</p>
+            <a href="https://fonts.google.com/specimen/Open+Sans" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="sans-serif">
+            <div class="font-preview" style="font-family: 'Source Sans Pro', sans-serif;">Source Sans Pro Preview</div>
+            <h3>Source Sans Pro</h3>
+            <p>Sans-serif, Minimalist: Clean and functional, suited for educational platforms.</p>
+            <a href="https://fonts.google.com/specimen/Source+Sans+Pro" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="sans-serif">
+            <div class="font-preview" style="font-family: 'Raleway', sans-serif;">Raleway Preview</div>
+            <h3>Raleway</h3>
+            <p>Sans-serif, Sleek: Thin and elegant, ideal for modern business or agency sites.</p>
+            <a href="https://fonts.google.com/specimen/Raleway" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="serif">
+            <div class="font-preview" style="font-family: 'Lora', serif;">Lora Preview</div>
+            <h3>Lora</h3>
+            <p>Serif, Elegant: Sophisticated and readable, perfect for blogs and editorial content.</p>
+            <a href="https://fonts.google.com/specimen/Lora" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="serif">
+            <div class="font-preview" style="font-family: 'Playfair Display', serif;">Playfair Display Preview</div>
+            <h3>Playfair Display</h3>
+            <p>Serif, Decorative: Luxurious and artistic, great for high-end portfolios.</p>
+            <a href="https://fonts.google.com/specimen/Playfair+Display" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="serif">
+            <div class="font-preview" style="font-family: 'Merriweather', serif;">Merriweather Preview</div>
+            <h3>Merriweather</h3>
+            <p>Serif, Traditional: Warm and approachable, ideal for non-profits and blogs.</p>
+            <a href="https://fonts.google.com/specimen/Merriweather" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="serif">
+            <div class="font-preview" style="font-family: 'Georgia', serif;">Georgia Preview</div>
+            <h3>Georgia</h3>
+            <p>Serif, Classic: Professional and elegant, suited for business and editorial sites.</p>
+            <a href="https://fonts.google.com/specimen/Georgia" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="serif">
+            <div class="font-preview" style="font-family: 'Crimson Text', serif;">Crimson Text Preview</div>
+            <h3>Crimson Text</h3>
+            <p>Serif, Refined: Subtle and polished, great for blogs and educational content.</p>
+            <a href="https://fonts.google.com/specimen/Crimson+Text" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="display">
+            <div class="font-preview" style="font-family: 'Bebas Neue', sans-serif;">Bebas Neue Preview</div>
+            <h3>Bebas Neue</h3>
+            <p>Display, Bold: Impactful and dramatic, perfect for headings in creative sites.</p>
+            <a href="https://fonts.google.com/specimen/Bebas+Neue" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="display">
+            <div class="font-preview" style="font-family: 'Oswald', sans-serif;">Oswald Preview</div>
+            <h3>Oswald</h3>
+            <p>Display, Geometric: Modern and assertive, ideal for portfolio or agency headers.</p>
+            <a href="https://fonts.google.com/specimen/Oswald" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="display">
+            <div class="font-preview" style="font-family: 'Lobster', cursive;">Lobster Preview</div>
+            <h3>Lobster</h3>
+            <p>Display, Retro: Fun and distinctive, great for creative or informal designs.</p>
+            <a href="https://fonts.google.com/specimen/Lobster" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="display">
+            <div class="font-preview" style="font-family: 'Abril Fatface', serif;">Abril Fatface Preview</div>
+            <h3>Abril Fatface</h3>
+            <p>Display, Vintage: Elegant and eye-catching, suited for high-impact headings.</p>
+            <a href="https://fonts.google.com/specimen/Abril+Fatface" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="handwriting">
+            <div class="font-preview" style="font-family: 'Dancing Script', cursive;">Dancing Script Preview</div>
+            <h3>Dancing Script</h3>
+            <p>Handwriting, Elegant: Flowing and artistic, ideal for creative portfolios.</p>
+            <a href="https://fonts.google.com/specimen/Dancing+Script" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="handwriting">
+            <div class="font-preview" style="font-family: 'Pacifico', cursive;">Pacifico Preview</div>
+            <h3>Pacifico</h3>
+            <p>Handwriting, Casual: Playful and approachable, great for non-profits or blogs.</p>
+            <a href="https://fonts.google.com/specimen/Pacifico" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="handwriting">
+            <div class="font-preview" style="font-family: 'Caveat', cursive;">Caveat Preview</div>
+            <h3>Caveat</h3>
+            <p>Handwriting, Organic: Warm and personal, suited for blogs or creative sites.</p>
+            <a href="https://fonts.google.com/specimen/Caveat" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="monospace">
+            <div class="font-preview" style="font-family: 'Source Code Pro', monospace;">Source Code Pro Preview</div>
+            <h3>Source Code Pro</h3>
+            <p>Monospace, Technical: Clear and functional, ideal for code snippets or tech sites.</p>
+            <a href="https://fonts.google.com/specimen/Source+Code+Pro" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="monospace">
+            <div class="font-preview" style="font-family: 'Fira Mono', monospace;">Fira Mono Preview</div>
+            <h3>Fira Mono</h3>
+            <p>Monospace, Modern: Sleek and readable, great for educational or tech platforms.</p>
+            <a href="https://fonts.google.com/specimen/Fira+Mono" target="_blank" class="try-btn">Try Font</a>
+        </div>
+        <div class="font-card" data-font-category="monospace">
+            <div class="font-preview" style="font-family: 'Inconsolata', monospace;">Inconsolata Preview</div>
+            <h3>Inconsolata</h3>
+            <p>Monospace, Minimalist: Clean and legible, perfect for technical or educational content.</p>
+            <a href="https://fonts.google.com/specimen/Inconsolata" target="_blank" class="try-btn">Try Font</a>
+        </div>
+    </div>
+</section>
+
+
+    <footer>
+        <p>Built by <strong>Freelance Axis</strong> | Your partner for stunning web designs © 2025</p>
+        <p><a href="mailto:contact@freelanceaxis.com">Contact Us</a> | <a href="https://freelanceaxis.com">Visit Freelance Axis</a></p>
+    </footer>
+<script>
+// Generate hex color based on category and color family
+function generateColor(category, family) {
+    let hue;
+    if (family === 'blue') hue = 180 + Math.random() * 80; // 180-260°
+    else if (family === 'red') hue = Math.random() * 60 > 30 ? Math.random() * 30 : 330 + Math.random() * 30; // 0-30°, 330-360°
+    else if (family === 'green') hue = 80 + Math.random() * 80; // 80-160°
+    else if (family === 'yellow') hue = 40 + Math.random() * 40; // 40-80°
+    else if (family === 'purple') hue = 260 + Math.random() * 70; // 260-330°
+    else if (family === 'orange') hue = 30 + Math.random() * 30; // 30-60°
+    else if (family === 'neutral') hue = Math.random() * 360; // Any hue
+    else hue = Math.random() * 360; // 'all' family
+    let saturation, lightness;
+    if (category === 'premium') {
+        saturation = 60 + Math.random() * 40; // Vibrant: 60-100%
+        lightness = 40 + Math.random() * 30; // Mid-range: 40-70%
+    } else if (category === 'classical') {
+        saturation = 20 + Math.random() * 40; // Muted: 20-60%
+        lightness = 30 + Math.random() * 30; // Darker: 30-60%
+    } else { // light
+        saturation = 30 + Math.random() * 30; // Soft: 30-60%
+        lightness = 70 + Math.random() * 25; // Light: 70-95%
+    }
+    if (family === 'neutral') saturation = Math.random() * 20; // Low saturation for neutral
+    return `hsl(${hue.toFixed(0)}, ${saturation.toFixed(0)}%, ${lightness.toFixed(0)}%)`;
+}
+
+// Generate a palette with n colors
+function generatePalette(n, category, family) {
+    return Array.from({ length: n }, () => generateColor(category, family));
+}
+
+// Palette counts per category
+const paletteCounts = {
+    premium: { 2: 71, 3: 203, 4: 56, 5: 134, 6: 131, 7: 171 },
+    classical: { 2: 71, 3: 203, 4: 56, 5: 134, 6: 131, 7: 171 },
+    light: { 2: 71, 3: 204, 4: 57, 5: 134, 6: 131, 7: 170 }
+};
+
+// Divide palettes among 7 color families
+const colorFamilies = ['blue', 'red', 'green', 'yellow', 'purple', 'orange', 'neutral'];
+const allPalettes = { premium: {}, classical: {}, light: {} };
+Object.keys(paletteCounts).forEach(category => {
+    allPalettes[category] = {};
+    Object.keys(paletteCounts[category]).forEach(n => {
+        allPalettes[category][n] = {};
+        colorFamilies.forEach(family => {
+            const count = Math.round(paletteCounts[category][n] / 7);
+            allPalettes[category][n][family] = Array.from(
+                { length: count },
+                () => generatePalette(parseInt(n), category, family)
+            );
+        });
+        // Adjust 'all' family to include all palettes for the color count
+        allPalettes[category][n]['all'] = Object.values(allPalettes[category][n])
+            .flat()
+            .slice(0, paletteCounts[category][n]);
+    });
+});
+
+// Update filter buttons based on category
+function updateFilters(category, family) {
+    const filterContainer = document.getElementById('filters');
+    filterContainer.innerHTML = '';
+    const counts = paletteCounts[category];
+    [2, 3, 4, 5, 6, 7].forEach(n => {
+        const btn = document.createElement('button');
+        btn.className = `filter-btn${n === 5 ? ' active' : ''}`;
+        btn.dataset.colors = n;
+        const paletteCount = family === 'all' ? counts[n] : Math.round(counts[n] / 7);
+        btn.textContent = `${n} Colors (${paletteCount})`;
+        filterContainer.appendChild(btn);
+    });
+    // Re-attach filter event listeners
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            const colorCount = parseInt(btn.dataset.colors);
+            renderPalettes(currentCategory, currentFamily, colorCount);
+        });
+    });
+}
+
+// Render palettes for a category, family, and color count
+let currentCategory = 'premium';
+let currentFamily = 'all';
+function renderPalettes(category, family, colorCount) {
+    const grid = document.getElementById('palettes-grid');
+    grid.innerHTML = '';
+    allPalettes[category][colorCount][family].forEach((palette, index) => {
+        const paletteDiv = document.createElement('div');
+        paletteDiv.className = 'palette';
+        paletteDiv.innerHTML = `
+            <div class="colors-preview">
+                ${palette.map(color => `<div class="color-swatch" style="background-color: ${color};"></div>`).join('')}
+            </div>
+            <div class="hex-codes">${palette.join(' ')}</div>
+            <button class="copy-btn" onclick="copyCSS(${JSON.stringify(palette).replace(/"/g, '&quot;')})">Copy CSS</button>
+        `;
+        grid.appendChild(paletteDiv);
+    });
+}
+
+// Copy CSS variables to clipboard
+function copyCSS(palette) {
+    const css = `:root {\n ${palette.map((color, i) => `--color${i+1}: ${color};`).join('\n ')}\n}`;
+    navigator.clipboard.writeText(css).then(() => {
+        alert('CSS copied! Paste into your stylesheet.');
+    });
+}
+
+// Category button event listeners for color palettes
+document.querySelectorAll('.category-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+        document.querySelectorAll('.category-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentCategory = btn.dataset.category;
+        updateFilters(currentCategory, currentFamily);
+        renderPalettes(currentCategory, currentFamily, 5);
+    });
+});
+
+// Color family button event listeners
+document.querySelectorAll('.family-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+        document.querySelectorAll('.family-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFamily = btn.dataset.family;
+        updateFilters(currentCategory, currentFamily);
+        renderPalettes(currentCategory, currentFamily, 5);
+    });
+});
+
+// Font category button event listeners
+document.querySelectorAll('.font-category-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+        document.querySelectorAll('.font-category-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const category = btn.dataset.fontCategory;
+        const fontCards = document.querySelectorAll('.font-card');
+        fontCards.forEach(card => {
+            if (category === 'all' || card.dataset.fontCategory === category) {
+                card.style.display = 'block';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    });
+});
+
+// Initial setup for color palettes
+updateFilters('premium', 'all');
+renderPalettes('premium', 'all', 5);
+</script>
+    </body>
+</html>
